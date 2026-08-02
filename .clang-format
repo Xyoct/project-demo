@@ -1,0 +1,23 @@
+# 基于 Google 风格（会继承 Google 的所有大括号、换行规则）
+BasedOnStyle: Google
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true   # 函数定义后的大括号换行[reference:7]
+  AfterClass: false     # 类定义后不换行[reference:8]
+  AfterControlStatement: false  # if/for/while 等控制语句后不换行[reference:9]
+  AfterEnum: false      # 枚举定义后不换行[reference:10]
+  AfterStruct: false    # 结构体定义后不换行[reference:11]
+  BeforeCatch: false    # catch 前不换行[reference:12]
+  BeforeElse: false     # else 前不换行[reference:13]
+
+# 覆盖/修改继承来的规则 —— 将缩进改为 4 空格
+IndentWidth: 4
+
+# 缩进继续使用空格（不用 Tab）
+UseTab: Never
+
+# 列宽限制设为 100 字符（Google 默认是 80）
+ColumnLimit: 100
+
+# 指针和引用的对齐方式（左边对齐）
+PointerAlignment: Left

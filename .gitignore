@@ -1,0 +1,19 @@
+build/
+.git/
+.cache/
+temp/
+.env
+out/
+cmake-build-*/
+
+# 编译好的库文件（二进制）
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+
+# 包管理器本地缓存（比如 vcpkg 的 installed 目录）
+vcpkg_installed/
+install/

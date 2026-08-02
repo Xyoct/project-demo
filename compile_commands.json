@@ -1,0 +1,26 @@
+[
+{
+  "directory": "D:/Code/Cpp/Try/build",
+  "command": "g++  @CMakeFiles\\my_program.dir\\includes_CXX.rsp  -g -O0 -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\main.cpp.obj -c D:\\Code\\Cpp\\Try\\src\\main.cpp",
+  "file": "D:/Code/Cpp/Try/src/main.cpp",
+  "output": "CMakeFiles/my_program.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Code/Cpp/Try/build",
+  "command": "g++  @CMakeFiles\\my_program.dir\\includes_CXX.rsp  -g -O0 -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\file.cpp.obj -c D:\\Code\\Cpp\\Try\\src\\file.cpp",
+  "file": "D:/Code/Cpp/Try/src/file.cpp",
+  "output": "CMakeFiles/my_program.dir/src/file.cpp.obj"
+},
+{
+  "directory": "D:/Code/Cpp/Try/build",
+  "command": "g++  @CMakeFiles\\my_program.dir\\includes_CXX.rsp  -g -O0 -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\log.cpp.obj -c D:\\Code\\Cpp\\Try\\src\\log.cpp",
+  "file": "D:/Code/Cpp/Try/src/log.cpp",
+  "output": "CMakeFiles/my_program.dir/src/log.cpp.obj"
+},
+{
+  "directory": "D:/Code/Cpp/Try/build",
+  "command": "g++  @CMakeFiles\\my_program.dir\\includes_CXX.rsp  -g -O0 -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\config.cpp.obj -c D:\\Code\\Cpp\\Try\\src\\config.cpp",
+  "file": "D:/Code/Cpp/Try/src/config.cpp",
+  "output": "CMakeFiles/my_program.dir/src/config.cpp.obj"
+}
+]

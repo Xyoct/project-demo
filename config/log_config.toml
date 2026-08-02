@@ -1,0 +1,11 @@
+# 日志配置文件 (TOML 格式)
+
+[logger]
+# 日志文件存储路径（相对或绝对路径）
+log_file_path = "../logs/log.txt"
+
+# 是否启用文件输出（true/false）
+enable_file_output = true
+
+# 日志级别：0=INFO, 1=WARNING, 2=ERROR
+log_level = 0
