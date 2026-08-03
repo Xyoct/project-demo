@@ -17,7 +17,7 @@ bool Config::init()
 {
     Log& log = Log::get();
     std::filesystem::path exePath = utils::getExeDirectory().value_or(std::filesystem::current_path());
-    std::filesystem::path configPath = exePath / ".." / "config" / "log_config.toml";
+    std::filesystem::path configPath = exePath / "config" / "log_config.toml";
     if (!std::filesystem::exists(configPath)) {
         log.error("Not found config file!");
         return false;

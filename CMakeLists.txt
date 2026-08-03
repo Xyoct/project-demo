@@ -14,7 +14,7 @@ endif()
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # 设置 exe 输出到 build/bin
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
+# set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 # ---------- 调试与优化标志 ----------
 if(CMAKE_BUILD_TYPE STREQUAL "Debug")
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -O0")
@@ -49,6 +49,7 @@ target_sources(try PRIVATE src/config.cpp src/util.cpp src/log.cpp)
 file(COPY ${CMAKE_CURRENT_SOURCE_DIR}/config/ 
      DESTINATION ${CMAKE_CURRENT_BINARY_DIR}/config)
 
-install(TARGETS try RUNTIME DESTINATION bin)
+set(CMAKE_INSTALL_PREFIX ${CMAKE_BINARY_DIR}/output)
+install(TARGETS try RUNTIME DESTINATION .)
 install(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/config/ 
-        DESTINATION config) # 查找库时，指定到 lib/log 子目录
+        DESTINATION config)
